@@ -1,3 +1,8 @@
+## Application Preview
+
+![Number Analyzer Screenshot](app-preview.png)
+
+
 # Number Analyzer
 
 Number Analyzer is a small Python desktop application I built using Tkinter.
