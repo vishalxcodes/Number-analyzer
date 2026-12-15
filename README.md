@@ -1,6 +1,6 @@
 ## Application Preview
 
-![Number Analyzer Screenshot](app-preview.png)
+![Number Analyzer Screenshot](app_preview.png)
 
 
 # Number Analyzer
