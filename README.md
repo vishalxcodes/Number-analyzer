@@ -27,7 +27,7 @@ It also handles invalid inputs so the application doesn't crash when someone ent
 2. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/vishalxcodes/Number-analyzer.git
    ```
 
 3. Open the project folder.
